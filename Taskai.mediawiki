@@ -1,0 +1,33 @@
+= 1. Taškai =
+
+Visi taškai saugomi duombazėje. Taigi vėliau galima naudoti kitur, traukti (eksportuoti) į shape failus (dar nepadaryta) ar pan.
+
+== 1.1. Naujo taško kūrimas ==
+
+Paspaudus dešinėje viršuje esantį mygtuką „Pridėti tašką“ žymeklis pasikeis į kryžiuką - galima nurodyti naujo taško poziciją - bus pridėtas naujas taškas pavadinimu „null“. Pavadinimą iš „null“ galima pakeisti naudojant redagavimo funkcionalumą (žr. 1.2.).
+
+[[/image/add_point.png|Pridėti tašką]]
+
+Naują tašką galima kurti ir įvedant jo LKS94 ar WGS84 koordinates:
+
+[[/image/new_point.png|Naujas taškas]]
+
+== 1.2. Esamo taško atributų keitimas ==
+
+Paspaudus ant jau sukurto taško atsidarys keitimo dialogas. Suvedus/pakeitus reikšmę spaudžiam „Įrašyti“.
+
+[[/image/point_attributes.png|Taško atributai]]
+
+== 1.3. Esamo taško naikinimas ==
+
+Paspaudus ant jau sukurto taško galima atsidariusiame dialoge spausti „Ištrinti“ - taškas bus ištrintas.
+
+[[/image/delete_point.png|Trinti tašką]]
+
+== 1.4. Esamo taško pozicijos keitimas (perkėlimas) ==
+
+Paspaudus ant jau sukurto taško galima parinkti „Perkelti“:
+
+[[/image/move_point.png|Perkelti tašką]]
+
+Pelės žymeklis pasikeis į kryžiuką, tada su pele reikia paspausti ant naujos taško pozicijos (taškas bus perkeltas).
