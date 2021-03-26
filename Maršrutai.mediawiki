@@ -6,7 +6,7 @@ Paspaudus dešinėje viršuje esantį mygtuką „Pridėti maršrutą“ persiju
 
 Persijungus į maršruto kūrimo režimą mygtuko tekstas pasikeičia į „Išjungti maršrutą“ - jį paspaudus bus išeinama iš maršruto kūrimo režimo (išjungiamas rodomas maršrutas).
 
-**Dėmesio!** Jokie maršruto pakeitimai paspaudus „Išjungti maršrutą“ neįrašomi. Įsitikinkite, kad įrašėte pakeitimus!
+'''Dėmesio!''' Jokie maršruto pakeitimai paspaudus „Išjungti maršrutą“ neįrašomi. Įsitikinkite, kad įrašėte pakeitimus!
 
 == 2.1. Įrašyto maršruto įkėlimas ==
 
@@ -124,7 +124,7 @@ Baigus darbą su maršrutu, galite išeiti iš maršruto režimą, spausdami myg
 
 [[/image/close_route.png|Išjungti maršrutą]]
 
-**Pastaba:** prototipe maršrutas bus tiesiog išjungtas, neįrašant ir neįspėjant. Įrašykite pakeitimus prieš spausdami šį mygtuką.
+'''Pastaba:''' prototipe maršrutas bus tiesiog išjungtas, neįrašant ir neįspėjant. Įrašykite pakeitimus prieš spausdami šį mygtuką.
 
 == 2.11 Maršruto rodymas ==
 
