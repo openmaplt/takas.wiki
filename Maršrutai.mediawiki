@@ -36,7 +36,7 @@ Pagalbiniam taškui iš pradžių suteikiamas pavadinimas „Pozicija“, jį ga
 
 [[/image/route_example_1.png|Pridėtas taškas]]
 
-Atsidarys laukas, kuriame galėsite pakeisti pavadinimą ir tada spausti „Pakeisti“:
+Atsidarys laukas, kuriame galėsite pakeisti pavadinimą ir tada spausti „Pakeisti“ (arba tiesiog ''[Enter]''):
 
 [[/image/rename_point.png|Keisti pavadinimą]]
 
@@ -112,13 +112,43 @@ Paspaudus pele ne ant atkarpos, ji bus nužymėta:
 
 Vėl pažymėję galėsite toliau keisti bekelės atkarpos geometriją.
 
-== 2.9. Maršruto įrašymas ==
+== 2.9. Maršruto taško žymeklis ==
+
+Pagal nutylėjimą žemėlapyje rodomas kiekvieno taško žymeklis. Bet žymeklio rodymą galima išjungti mygtuku:
+
+[[/image/display_route_marker.png|Taško žymeklio rodymas]]
+
+Ši funkcija gali būti reikalinga, jei papildomas taškas nežymi kažkokio svarbaus objekto, o yra padėtas tik tam, kad maršrutas būtų nukreiptas kitokiu nei trumpiausias keliu (pvz. lengvesniu, vaizdingesniu ar pan.).
+
+Žemiau pateiktame pavyzdyje norima keliautoją nukreipti palei ežerus, o ne tiesiausiu/trumpiausiu keliu, todėl pridedamas „Nukreipimo taškas“:
+
+[[/image/marsrutas_su_nukreipimo_tasku.png]]
+
+Nukreipimo taškas pats savaime nežymi jokio svarbaus taško, todėl jo žymeklį galima panaikinti:
+
+[[/image/nukrypimas_nuo_marsruto_be_zymeklio.png]]
+
+== 2.10. Pakartotiniai taškai ==
+
+Kai maršrutas nukreipia nuo pagrindinio tako link kokio nors objekto ir atgal, t.y. kai reikia nuo (sustojimo) taško nuvykti iki objekto ir grįžti prie to paties taško, galima sukurti tokio (sustojimo) taško kopiją maršrute:
+
+[[/image/display_route_marker_shadow.png|Taško kopija]]
+
+Tokia taško kopija nedubliuos žymeklių, ir pozicija bus visada tokia pati, kaip ir pradinis taškas. T.y. jei perkelsite pradinį tašką, automatiškai persikels ir visų jo kopijų koordinatės.
+
+Pakartotinio taško naudojimo pavyzdys:
+
+[[/image/nukrypimas_nuo_marsruto.png|Nukrypimas nuo maršruto]]
+
+Šitame pavyzdyje važiuojama automobiliu, sustojimo vietoje jis paliekamas, pėsčiomis einama iki maudyklos, tada grįžtama iki sustojimo vietos ir tęsiama kelionė. Sustojimui buvo sukurta taško kopija (kopijos taško pavadinimo pabaigoje pridedama žvaigždutė, taipogi kopijos taškui negalima kurti kopijos bei rodyti/nerodyti žymeklio).
+
+== 2.11. Maršruto įrašymas ==
 
 Baigus maršruto pakeitimus jį galima įrašyti į duomenų bazę, kad būtų galima naudoti vėliau. Tai daroma spaudžiant mygtuką „įrašyti“:
 
 [[/image/save_route.png|Įrašyti maršrutą]]
 
-== 2.10. Išėjimas iš maršruto režimo ==
+== 2.12. Išėjimas iš maršruto režimo ==
 
 Baigus darbą su maršrutu, galite išeiti iš maršruto režimą, spausdami mygtuką „Išjungti maršrutą“, kurį rasite toje pačioje vietoje, kur buvo mygtukas „Įjungti maršrutą“ - lango viršutiniame dešiniame kampe:
 
@@ -126,7 +156,7 @@ Baigus darbą su maršrutu, galite išeiti iš maršruto režimą, spausdami myg
 
 '''Pastaba:''' prototipe maršrutas bus tiesiog išjungtas, neįrašant ir neįspėjant. Įrašykite pakeitimus prieš spausdami šį mygtuką.
 
-== 2.11 Maršruto rodymas ==
+== 2.13 Maršruto rodymas ==
 
 Sukūrus maršrutą (įrašius į db), gaunama nuoroda į jį:
 
